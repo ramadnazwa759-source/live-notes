@@ -1,16 +1,28 @@
-# live_notes
+<img width="842" height="537" alt="image" src="https://github.com/user-attachments/assets/bb2dabb3-1940-4b53-942f-d4f9738c86cb" /># Aplikasi Live Notes menggunakan Firebase Firestore
 
-A new Flutter project.
+##  Langkah 1: Persiapan Firebase
+Membuat Projek yang diberi nama LiveNotes
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/21355e14-f24a-4d48-9f2a-9619c5093448" />
 
-## Getting Started
+## Menambahkan Fitur Edit atau Update 
+- Pastikan ketika ListTile ditekan (`onTap`), modal form muncul dengan data lama
+<img width="712" height="233" alt="image" src="https://github.com/user-attachments/assets/946fe50f-dba8-4526-820b-b28e12a0ee74" />
 
-This project is a starting point for a Flutter application.
+- Gunakan Firestore update untuk menyimpan perubahan
+<img width="842" height="537" alt="image" src="https://github.com/user-attachments/assets/5ef70ebb-3dbb-4b10-9e3f-565fd69482e4" />
 
-A few resources to get you started if this is your first Flutter project:
+## Hasil Testing
+1. Tampilan Halaman LiveNotes
+<img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/30e56e96-3f2d-4d2e-a1ae-96bd1579ac0a" />
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+3. Tekan + Untuk menambah catatan
+<img width="540" height="1170" alt="image" src="https://github.com/user-attachments/assets/26c2fee3-baa3-4238-bfb4-79feadd19d48" />
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+4. Tampilan setelah ditambahkan
+<img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/d9036873-9dc1-40d8-b606-08fdf3575343" />
+
+6. Tekan catatan lama untuk melakukan Update
+<img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/e2bf862f-2827-4ee8-aaa8-8b8e94736079" />
+
+8. Tekan Icon Sampah untuk menghapus Catatan
+<img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/cf33fdd1-ae74-4540-a0e0-15f504e406b4" />
